@@ -8,7 +8,7 @@ import AnimatedSection from "@/components/AnimatedSection";
 import FeaturedTours from "@/components/home/FeaturedTours";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import Testimonials from "@/components/home/Testimonials";
-import BookingForm from "@/components/home/BookingForm";
+import BookNowSection from "@/components/home/BookNowSection";
 import GallerySection from "@/components/home/GallerySection";
 
 export const metadata: Metadata = {
@@ -56,9 +56,9 @@ export default function Home() {
         <HeroUpdated />
       </section>
       
-      {/* Booking Form Section */}
+      {/* Book Now Section */}
       <section className="py-16 bg-white relative -mt-16 z-20 mb-12">
-        <BookingForm />
+        <BookNowSection />
       </section>
       
       {/* Experience Categories Section */}
